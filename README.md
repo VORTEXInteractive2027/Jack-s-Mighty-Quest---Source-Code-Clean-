@@ -21,12 +21,12 @@ By viewing or interacting with this repository, you agree to the following rules
 ## Credits
 
 ### Programming and Planning
-* PixelForge07
-* DarkXSS
-* XxInfinity_EaglexX
+* PixelForge07 (Lead Developer and Planner)
+* DarkXSS (Assistant Programmer)
+* XxInfinity_EaglexX (Assistant Planner)
 
 ### Sound Design and Music
-* PixelForge07
+* PixelForge07 (Lead Composer)
 * Xiancat (How2Bboss)
 * FN76
 * Shiru8bit
